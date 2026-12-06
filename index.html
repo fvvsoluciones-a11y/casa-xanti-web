@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Casa Xanti · Casa rural con bienestar en La Rioja Alta</title>
+<meta name="description" content="Casa rural con bienestar en La Rioja Alta: habitaciones accesibles entre viñedos, piscina climatizada, sauna y experiencias de vino.">
+<meta property="og:title" content="Casa Xanti · Casa rural con bienestar en La Rioja Alta">
+<meta property="og:description" content="Descanso, bienestar y vino entre viñedos. Habitaciones accesibles, piscina climatizada y sauna.">
+<meta property="og:image" content="img/01-hero-vinedo.jpg">
+<meta name="theme-color" content="#2F5A3C">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--g:#2F5A3C;--gd:#1F2E24;--cream:#F4EBD9;--bg:#FBF7EE;--gold:#B8893E;--ink:#26302A;--line:#E3D8BF}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:100%}
+html.big{font-size:125%}
+body{margin:0;font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+img{max-width:100%;display:block}
+a{color:var(--g)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #B8893E;outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:#fff;padding:10px 16px;z-index:100}
+.skip:focus{left:8px;top:8px}
+.serif{font-family:'Cormorant Garamond',serif}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+.topbar{background:var(--g);color:var(--cream);padding:10px 20px;font-size:.9rem;text-align:center}
+header.nav{position:sticky;top:0;z-index:50;background:rgba(251,247,238,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:12px;padding-bottom:12px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{height:48px;width:auto}
+.brand span{font-family:'Cormorant Garamond',serif;font-size:1.9rem;font-weight:700;color:var(--g);white-space:nowrap}
+nav.menu{display:flex;gap:26px;font-weight:500;font-size:.95rem}
+nav.menu a{text-decoration:none;color:var(--ink);padding:6px 2px;border-bottom:2px solid transparent}
+nav.menu a:hover{border-color:var(--gold)}
+.tools{display:flex;align-items:center;gap:10px}
+.btn{display:inline-block;background:var(--gold);color:#1F1A10;text-decoration:none;font-weight:600;padding:13px 26px;border-radius:4px;border:0;font-size:1rem;cursor:pointer;font-family:inherit}
+.btn:hover{background:#A57A33}
+.btn.g{background:var(--g);color:#fff}.btn.g:hover{background:#1E3D28}
+.btn.o{background:transparent;border:1.5px solid var(--cream);color:var(--cream)}
+.btn.o:hover{background:rgba(255,255,255,.12)}
+.ghost{background:#fff;border:1px solid #B9AE95;border-radius:4px;padding:9px 12px;font-weight:600;cursor:pointer;font-family:inherit;color:var(--ink)}
+.burger{display:none}
+.hero{position:relative;min-height:640px;color:#FBF7EE;display:flex;align-items:center;background:#2F5A3C url(img/01-hero-vinedo.jpg) center/cover no-repeat}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,38,26,.82) 0%,rgba(20,38,26,.55) 48%,rgba(20,38,26,.15) 100%)}
+.hero .wrap{width:100%;position:relative;padding-top:90px;padding-bottom:130px}
+.kicker{letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;color:#E8CF9B;font-weight:600;margin:0 0 14px}
+.hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(2.6rem,6vw,4.6rem);line-height:1.02;margin:0 0 20px;max-width:760px}
+.hero p.lead{font-size:1.2rem;max-width:600px;color:#F4EBD9;margin:0 0 30px}
+.ctas{display:flex;flex-wrap:wrap;gap:14px}
+.book{position:relative;margin:-64px auto 0;max-width:1180px;background:#fff;border:1px solid var(--line);border-radius:6px;padding:24px 26px;box-shadow:0 8px 28px rgba(31,26,16,.14);display:flex;flex-wrap:wrap;gap:16px;align-items:flex-end;z-index:5;width:calc(100% - 56px)}
+.book .f{flex:1 1 150px;min-width:0}
+.book label{display:block;font-size:.8rem;font-weight:600;margin-bottom:6px;color:#444}
+.book input,.book select{width:100%;padding:12px;border:1px solid #B9AE95;border-radius:4px;font-size:1rem;background:#fff;font-family:inherit;color:var(--ink)}
+.msg{flex:1 1 100%;margin:0;padding:12px 14px;border-radius:4px;background:#EEF4EE;border:1px solid #B8C9B8;font-size:.95rem}
+.msg[hidden]{display:none}
+section{padding:88px 0 20px}
+h2.t{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,4vw,2.9rem);color:var(--g);margin:0 0 10px;line-height:1.1}
+p.sub{font-size:1.12rem;color:#46504A;max-width:700px;margin:0 0 34px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:28px}
+.card{background:#fff;border:1px solid var(--line);border-radius:6px;overflow:hidden;display:flex;flex-direction:column}
+.card .ph{aspect-ratio:16/10;overflow:hidden;cursor:zoom-in;background:#EADFC8}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .ph img{transform:scale(1.04)}
+.card .b{padding:22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{font-family:'Cormorant Garamond',serif;font-size:1.75rem;color:var(--g);margin:0}
+.card p{margin:0;color:#46504A}
+.price{margin-top:auto;padding-top:8px;font-size:.95rem}
+.price strong{font-size:1.25rem}
+.note{font-size:.82rem;color:#6A6A6A;margin:18px 0 0}
+.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:48px;align-items:center}
+.split img{border-radius:6px;width:100%;aspect-ratio:4/3;object-fit:cover;cursor:zoom-in}
+.band{background:var(--cream);margin-top:70px;padding:88px 0}
+.band ul{padding-left:20px;line-height:1.9;font-size:1.05rem;color:#3C463F}
+.pack{border:1px solid #D9CDB0;border-radius:6px;padding:28px;background:#fff;display:flex;flex-direction:column;gap:8px}
+.pack .k{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:#8A6A2C;font-weight:600;margin:0}
+.pack h3{font-family:'Cormorant Garamond',serif;font-size:1.9rem;color:var(--g);margin:0}
+.access{background:var(--g);color:#FBF7EE;margin-top:70px;padding:88px 0}
+.access h2{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,4vw,2.9rem);margin:0 0 12px}
+.grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;margin-top:30px}
+.grid4 div{border-top:2px solid var(--gold);padding-top:14px}
+.grid4 h3{margin:0 0 6px;font-size:1.1rem}
+.grid4 p{margin:0;font-size:.95rem;color:#E5EDE5}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.gal button{border:0;padding:0;background:none;cursor:zoom-in;border-radius:6px;overflow:hidden;aspect-ratio:4/3}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.gal button:hover img{transform:scale(1.05)}
+.map{width:100%;height:320px;border:1px solid var(--line);border-radius:6px}
+footer{background:var(--gd);color:#D9E4D9;padding:48px 0;margin-top:80px;font-size:.95rem}
+footer .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:30px}
+footer strong{color:#fff}
+footer a{color:#E8CF9B}
+.lb{position:fixed;inset:0;background:rgba(10,16,12,.92);display:none;align-items:center;justify-content:center;z-index:200;padding:20px}
+.lb.on{display:flex}
+.lb img{max-height:88vh;max-width:94vw;border-radius:4px}
+.lb button{position:absolute;background:rgba(255,255,255,.16);color:#fff;border:0;width:48px;height:48px;border-radius:50%;font-size:1.6rem;cursor:pointer}
+.lb .x{top:18px;right:18px}.lb .p{left:14px;top:50%}.lb .n{right:14px;top:50%}
+.lb .c{position:absolute;bottom:18px;left:0;right:0;text-align:center;color:#ddd;font-size:.9rem}
+@media(max-width:860px){
+ .brand span{font-size:1.5rem}.brand img{height:40px}
+ nav.menu{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);flex-direction:column;gap:0;padding:8px 28px 18px;border-bottom:1px solid var(--line)}
+ nav.menu.open{display:flex}
+ nav.menu a{padding:14px 0;border-bottom:1px solid var(--line)}
+ .burger{display:inline-block}
+ .tools .btn{display:none}
+ .hero{min-height:560px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<div class="topbar">Reserva directa en esta web: mejor precio garantizado y desayuno incluido</div>
+<header class="nav">
+ <div class="wrap">
+  <a class="brand" href="#inicio" aria-label="Casa Xanti, inicio"><img src="img/logo.png" alt="Logotipo de Casa Xanti"><span>Casa Xanti</span></a>
+  <nav class="menu" id="menu" aria-label="Principal">
+   <a href="#habitaciones">Habitaciones</a><a href="#bienestar">Bienestar</a><a href="#paquetes">Experiencias</a><a href="#accesibilidad">Accesibilidad</a><a href="#galeria">Galería</a><a href="#llegar">Cómo llegar</a>
+  </nav>
+  <div class="tools">
+   <button class="ghost" id="sz" type="button" aria-pressed="false" title="Aumentar el tamaño del texto">A+</button>
+   <a class="btn" href="#reservar">Reservar</a>
+   <button class="ghost burger" id="bg" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+  </div>
+ </div>
+</header>
+
+<main id="contenido">
+<div class="hero" id="inicio" role="img" aria-label="Amanecer entre viñedos de La Rioja Alta con una casa de piedra al fondo">
+ <div class="wrap">
+  <p class="kicker">Casa rural con bienestar · La Rioja Alta</p>
+  <h1>Un lugar para reconectar con tu esencia</h1>
+  <p class="lead">Ocho habitaciones plenamente accesibles entre viñedos, con piscina climatizada, sauna y experiencias de vino. Descanso, cuidado personal y hospitalidad cercana.</p>
+  <div class="ctas"><a class="btn" href="#reservar">Ver disponibilidad</a><a class="btn o" href="#paquetes">Ver paquetes</a></div>
+ </div>
+</div>
+
+<form class="book" id="reservar" aria-label="Consultar disponibilidad" novalidate>
+ <div class="f"><label for="fe">Entrada</label><input id="fe" type="date"></div>
+ <div class="f"><label for="fs">Salida</label><input id="fs" type="date"></div>
+ <div class="f"><label for="fp">Personas</label><select id="fp"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5 o más</option></select></div>
+ <div class="f"><label for="fa">Accesibilidad</label><select id="fa"><option>Sin necesidades</option><option>Habitación adaptada</option><option>Movilidad reducida</option><option>Baja visión</option><option>Otra (nos lo cuentas)</option></select></div>
+ <button class="btn g" type="submit">Ver disponibilidad</button>
+ <p class="msg" id="msg" role="status" hidden></p>
+</form>
+
+<section id="habitaciones"><div class="wrap">
+ <h2 class="t">Habitaciones</h2>
+ <p class="sub">Ocho habitaciones dobles de 21 m² con baño en suite. Las de planta baja están adaptadas, con ducha a ras de suelo y espacio de giro.</p>
+ <div class="cards">
+  <article class="card"><div class="ph" data-lb="img/05-habitacion-accesible.jpg"><img src="img/05-habitacion-accesible.jpg" alt="Habitación accesible en planta baja con ducha a ras de suelo y cama articulada" loading="lazy"></div><div class="b"><h3>Habitación accesible</h3><p>Planta baja, ducha a ras de suelo, cama articulada opcional y domótica por voz.</p><p class="price"><strong>desde 95 €</strong> por noche, con desayuno</p></div></article>
+  <article class="card"><div class="ph" data-lb="img/03-habitacion-superior.jpg"><img src="img/03-habitacion-superior.jpg" alt="Habitación con cama grande y ventana con vistas al viñedo" loading="lazy"></div><div class="b"><h3>Habitación con vistas</h3><p>Planta primera, con ascensor accesible, vistas al viñedo y baño en suite.</p><p class="price"><strong>desde 95 €</strong> por noche, con desayuno</p></div></article>
+  <article class="card"><div class="ph" data-lb="img/04-habitacion-doble.jpg"><img src="img/04-habitacion-doble.jpg" alt="Habitación doble luminosa con cabecero de forja y ropa de lino" loading="lazy"></div><div class="b"><h3>Habitación doble</h3><p>Luminosa y tranquila, con cama doble o dos camas, ropa de lino y baño en suite.</p><p class="price"><strong>desde 95 €</strong> por noche, con desayuno</p></div></article>
+  <article class="card"><div class="ph" data-lb="img/09-desayuno.jpg"><img src="img/09-desayuno.jpg" alt="Mesa de desayuno con pan, queso, fruta, miel y aceite de la zona" loading="lazy"></div><div class="b"><h3>Desayunos de la zona</h3><p>Pan, quesos, fruta, miel y aceite de productores cercanos, en el comedor de los huéspedes.</p><p class="price">Incluido en todas las tarifas</p></div></article>
+  <article class="card"><div class="ph" data-lb="img/08-salon-chimenea.jpg"><img src="img/08-salon-chimenea.jpg" alt="Salón con chimenea de piedra encendida y sofás de lino" loading="lazy"></div><div class="b"><h3>Salón con chimenea</h3><p>Espacio de uso exclusivo de los huéspedes para leer, charlar o descansar.</p><p class="price">Incluido para huéspedes</p></div></article>
+ </div>
+ <p class="note">Precios de ejemplo, sin IVA. Se actualizarán con el motor de reservas.</p>
+</div></section>
+
+<div class="band" id="bienestar"><div class="wrap split">
+ <img src="img/06-piscina-spa.jpg" alt="Piscina climatizada interior con vigas de madera y muro de piedra" data-lb="img/06-piscina-spa.jpg" loading="lazy">
+ <div>
+  <h2 class="t">Bienestar en la bodega</h2>
+  <p class="sub" style="margin-bottom:18px">Piscina climatizada de 8 × 4 metros con acceso adaptado, sauna, baño turco y sala de relax, en el calado de piedra de la casa.</p>
+  <ul><li>Piscina climatizada todo el año</li><li>Sauna y baño turco</li><li>Sala de relax y tratamientos con cita previa</li><li>Day spa también para personas no alojadas</li></ul>
+  <a class="btn g" href="#reservar">Reservar day spa</a>
+ </div>
+</div></div>
+
+<section id="paquetes"><div class="wrap">
+ <h2 class="t">Experiencias y paquetes</h2>
+ <p class="sub">Ofertas cerradas que combinan alojamiento, bienestar y vino de la zona.</p>
+ <div class="cards">
+  <article class="pack"><p class="k">Fin de semana</p><h3>Bienestar y vino</h3><p>Dos noches con desayuno, cata en bodega, cena de la zona y acceso al spa.</p><p><strong style="font-size:1.25rem">+70 €</strong> por habitación y noche sobre la tarifa básica</p></article>
+  <article class="pack"><p class="k">De domingo a jueves</p><h3>Sanidad y estudiantes</h3><p>Tarifa de convenio para profesionales sanitarios y estudiantes de enfermería, con descanso tras turnos o prácticas.</p><p><strong style="font-size:1.25rem">10 % menos</strong> en temporada baja</p></article>
+  <article class="pack"><p class="k">Otoño</p><h3>Vendimia</h3><p>Estancia en plena vendimia con visita a viñedo, cata y noche de spa.</p><p><strong style="font-size:1.25rem">[PRECIO]</strong> por determinar con las bodegas</p></article>
+ </div>
+</div></section>
+
+<div class="access" id="accesibilidad"><div class="wrap">
+ <h2>Accesibilidad que no se nota</h2>
+ <p style="max-width:720px;font-size:1.1rem;color:#F4EBD9;margin:0">Diseñada para que cada persona se mueva con autonomía, con la calidad de cualquier alojamiento boutique.</p>
+ <div class="grid4">
+  <div><h3>Itinerarios sin barreras</h3><p>De la entrada a la piscina, sin escalones.</p></div>
+  <div><h3>Baños adaptados</h3><p>Ducha a ras de suelo, apoyos y espacio de giro.</p></div>
+  <div><h3>Ascensor y camas articuladas</h3><p>Ascensor a la planta primera y camas articuladas opcionales.</p></div>
+  <div><h3>Web y contraste</h3><p>Textos grandes y contraste alto para personas con baja visión. Prueba el botón A+ de arriba.</p></div>
+ </div>
+</div></div>
+
+<section id="galeria"><div class="wrap">
+ <h2 class="t">Galería</h2>
+ <p class="sub">La casa, el entorno y los momentos que te esperan. Pulsa una imagen para verla grande.</p>
+ <div class="gal" id="gal"></div>
+ <p class="note">Imágenes ilustrativas. Se sustituirán por fotografías reales de la casa.</p>
+</div></section>
+
+<section id="llegar"><div class="wrap split">
+ <div>
+  <h2 class="t">Cómo llegar</h2>
+  <p class="sub" style="margin-bottom:16px">En La Rioja Alta, a los pies de la Sierra de Cantabria y rodeada de bodegas.</p>
+  <ul style="padding-left:20px;line-height:1.9;font-size:1.05rem;color:#3C463F">
+   <li>A 30 km de Logroño, unos 30 minutos en coche</li>
+   <li>A unos 58 km de Vitoria-Gasteiz</li>
+   <li>Cerca de Haro, San Vicente de la Sonsierra y Briones</li>
+  </ul>
+ </div>
+ <div>
+  <iframe class="map" title="Mapa de la zona, La Rioja Alta" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=-2.80%2C42.52%2C-2.62%2C42.61&amp;layer=mapnik"></iframe>
+  <p class="note">Ubicación aproximada de la zona. La dirección exacta se indicará al reservar.</p>
+ </div>
+</div></section>
+
+<section><div class="wrap" style="text-align:center">
+ <h2 class="t">Opiniones de nuestros huéspedes</h2>
+ <p style="margin:0 auto;max-width:620px;color:#5A5A5A">Aquí se mostrarán las valoraciones reales de Google y Tripadvisor cuando existan. No se publican opiniones de ejemplo.</p>
+</div></section>
+</main>
+
+<footer><div class="wrap cols">
+ <div><strong class="serif" style="font-size:1.6rem">Casa Xanti</strong><br>Casa rural con bienestar<br>La Rioja Alta<br>Registro turístico: [Nº DE REGISTRO]</div>
+ <div><strong>Contacto</strong><br>Teléfono: [TELÉFONO]<br>Correo: [CORREO]<br>WhatsApp: [NÚMERO]</div>
+ <div><strong>También en</strong><br>Booking.com · Airbnb · Tripadvisor<br><a href="#reservar">Reserva directa: mejor precio</a></div>
+ <div><strong>Legal</strong><br>Aviso legal · Privacidad (RGPD) · Cookies<br><span style="font-size:.82rem;color:#A9BBA9">Sitio de demostración: textos, precios e imágenes son provisionales.</span></div>
+</div></footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Imagen ampliada">
+ <button class="x" type="button" aria-label="Cerrar">×</button>
+ <button class="p" type="button" aria-label="Anterior">‹</button>
+ <img id="lbi" alt="">
+ <button class="n" type="button" aria-label="Siguiente">›</button>
+ <div class="c" id="lbc"></div>
+</div>
+
+<script>
+(function(){
+ var imgs=[
+  ['img/01-hero-vinedo.jpg','Amanecer entre viñedos de La Rioja Alta'],
+  ['img/02-fachada.jpg','Fachada de la casa rural, de piedra y madera'],
+  ['img/03-habitacion-superior.jpg','Habitación con vistas al viñedo'],
+  ['img/04-habitacion-doble.jpg','Habitación doble luminosa'],
+  ['img/05-habitacion-accesible.jpg','Habitación accesible con ducha a ras de suelo'],
+  ['img/06-piscina-spa.jpg','Piscina climatizada interior'],
+  ['img/07-sauna-masaje.jpg','Sauna y sala de masaje'],
+  ['img/08-salon-chimenea.jpg','Salón con chimenea de piedra'],
+  ['img/09-desayuno.jpg','Desayuno con productos de la zona'],
+  ['img/10-cata-vino.jpg','Cata de vino en la bodega'],
+  ['img/11-sendero-vinedo.jpg','Sendero entre viñedos en otoño'],
+  ['img/12-calle-piedra.jpg','Calle de piedra de un pueblo riojano']
+ ];
+ var gal=document.getElementById('gal'),cur=0,lb=document.getElementById('lb'),lbi=document.getElementById('lbi'),lbc=document.getElementById('lbc'),last=null;
+ imgs.forEach(function(it,i){
+  var b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Ampliar: '+it[1]);
+  b.innerHTML='<img src="'+it[0]+'" alt="'+it[1]+'" loading="lazy">';
+  b.onclick=function(){open(i,b)};gal.appendChild(b);
+ });
+ function idx(src){for(var i=0;i<imgs.length;i++)if(imgs[i][0]===src)return i;return 0}
+ function show(i){cur=(i+imgs.length)%imgs.length;lbi.src=imgs[cur][0];lbi.alt=imgs[cur][1];lbc.textContent=imgs[cur][1]+' · '+(cur+1)+'/'+imgs.length}
+ function open(i,el){last=el||document.activeElement;show(i);lb.classList.add('on');lb.querySelector('.x').focus()}
+ function close(){lb.classList.remove('on');if(last&&last.focus)last.focus()}
+ document.querySelectorAll('[data-lb]').forEach(function(e){e.onclick=function(){open(idx(e.getAttribute('data-lb')),e)}});
+ lb.querySelector('.x').onclick=close;
+ lb.querySelector('.p').onclick=function(){show(cur-1)};
+ lb.querySelector('.n').onclick=function(){show(cur+1)};
+ lb.onclick=function(e){if(e.target===lb)close()};
+ document.addEventListener('keydown',function(e){
+  if(!lb.classList.contains('on'))return;
+  if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1);
+ });
+ var menu=document.getElementById('menu'),bg=document.getElementById('bg');
+ bg.onclick=function(){var o=menu.classList.toggle('open');bg.setAttribute('aria-expanded',o)};
+ menu.querySelectorAll('a').forEach(function(a){a.onclick=function(){menu.classList.remove('open');bg.setAttribute('aria-expanded','false')}});
+ var sz=document.getElementById('sz');
+ sz.onclick=function(){var b=document.documentElement.classList.toggle('big');sz.setAttribute('aria-pressed',b);sz.textContent=b?'A−':'A+';sz.title=b?'Reducir el tamaño del texto':'Aumentar el tamaño del texto'};
+ var f=document.getElementById('reservar'),msg=document.getElementById('msg'),fe=document.getElementById('fe'),fs=document.getElementById('fs');
+ var t=new Date().toISOString().slice(0,10);fe.min=t;fs.min=t;
+ fe.onchange=function(){if(fe.value){fs.min=fe.value;if(fs.value&&fs.value<=fe.value)fs.value=''}};
+ f.onsubmit=function(e){
+  e.preventDefault();msg.hidden=false;
+  if(!fe.value||!fs.value||fs.value<=fe.value){msg.textContent='Elige una fecha de entrada y una de salida posterior.';return}
+  var n=Math.round((new Date(fs.value)-new Date(fe.value))/864e5);
+  msg.textContent='Demostración: aquí se mostraría la disponibilidad para '+n+(n===1?' noche':' noches')+' y '+document.getElementById('fp').value+' persona(s). El motor de reservas se conectará cuando la casa esté abierta.';
+ };
+})();
+</script>
+</body>
+</html>
