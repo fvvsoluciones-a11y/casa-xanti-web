@@ -1,0 +1,18 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Casa Rural Xanti · Recorrido virtual</title>
+<style>
+html,body{margin:0;height:100%;background:#1c1a17;font-family:Arial,Helvetica,sans-serif;overflow:hidden}
+canvas{position:fixed;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
+.cap{position:fixed;left:0;right:0;bottom:0;background:rgba(20,18,15,.88);color:#fff;padding:14px 18px 10px}
+.cap h1{margin:0 0 4px;font-size:26px}.cap p{margin:0 0 10px;font-size:20px;line-height:1.35;max-width:900px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+button{font-size:20px;font-weight:700;padding:12px 18px;border-radius:10px;border:2px solid #fff;background:#fff;color:#111;cursor:pointer}
+button.s{background:#2b2723;color:#fff}button:focus-visible{outline:4px solid #ffd54a}
+#n{color:#ddd;font-size:18px;margin:0 6px}
+.top{position:fixed;top:0;left:0;right:0;display:flex;flex-wrap:wrap;gap:8px;padding:10px}
+body.big .cap h1{font-size:34px}body.big .cap p{font-size:27px}body.big button{font-size:26px}
+body.still .cap,body.still .top{display:none}
+</style></head><body><canvas id="c"></canvas>
+<div class="top"><button class="s" data-v="ext">Exterior</button><button class="s" data-v="cut">Corte</button><button class="s" data-v="p0">Planta baja</button><button class="s" data-v="p1">Planta primera</button><button class="s" data-v="pb">Bodega y wellness</button><button class="s" id="big">A+ Letra grande</button></div>
+<div class="cap"><h1 id="t"></h1><p id="d"></p><div class="bar"><button id="prev">◀ Anterior</button><span id="n"></span><button id="next">Siguiente ▶</button><button class="s" id="tour">▶ Visita guiada</button></div></div>
+<script src="main.js"></script></body></html>
