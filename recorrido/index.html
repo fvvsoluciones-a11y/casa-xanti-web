@@ -11,8 +11,11 @@ button.s{background:#2b2723;color:#fff}button:focus-visible{outline:4px solid #f
 #n{color:#ddd;font-size:18px;margin:0 6px}
 .top{position:fixed;top:0;left:0;right:0;display:flex;flex-wrap:wrap;gap:8px;padding:10px}
 body.big .cap h1{font-size:34px}body.big .cap p{font-size:27px}body.big button{font-size:26px}
-body.still .cap,body.still .top{display:none}
+body.still .cap,body.still .top,body.still #ph{display:none}
+#ph{position:fixed;right:12px;top:70px;width:min(44vw,400px);background:#fff;border-radius:10px;padding:6px;box-shadow:0 6px 24px rgba(0,0,0,.45);display:none}
+#ph img{display:block;width:100%;border-radius:6px}#ph span{display:block;color:#444;font-size:14px;padding:4px 2px 0}
 </style></head><body><canvas id="c"></canvas>
 <div class="top"><button class="s" data-v="ext">Exterior</button><button class="s" data-v="cut">Corte</button><button class="s" data-v="p0">Planta baja</button><button class="s" data-v="p1">Planta primera</button><button class="s" data-v="pb">Bodega y wellness</button><button class="s" id="big">A+ Letra grande</button></div>
+<div id="ph"><img id="phi" alt="Imagen ilustrativa del espacio"><span>Así se vivirá · imagen ilustrativa</span></div>
 <div class="cap"><h1 id="t"></h1><p id="d"></p><div class="bar"><button id="prev">◀ Anterior</button><span id="n"></span><button id="next">Siguiente ▶</button><button class="s" id="tour">▶ Visita guiada</button></div></div>
 <script src="main.js"></script></body></html>
